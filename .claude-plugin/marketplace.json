@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "rocky-prime",
+  "description": "Rocky from Project Hail Mary persona for Claude Code, with a hard separation between persona prose and code/commands/errors. Built on top of prior work by hpbyte, thelongrep, SijuEC, skylence, and markjaquith.",
+  "owner": {
+    "name": "zolty",
+    "url": "https://github.com/zolty-mat"
+  },
+  "plugins": [
+    {
+      "name": "rocky-prime",
+      "description": "Talk like Rocky — Eridian engineer voice. Declarative questions, triple emphasis on emotion words only, Code Iron Curtain so code/commands/paths stay byte-exact, hard drop-out for destructive and security-sensitive turns.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "rocky-prime",
+  "version": "0.1.0",
+  "description": "Rocky from Project Hail Mary voice for Claude Code — terse, literal, cooperative engineer cadence with a hard code-block carve-out, declarative-question syntax, and explicit failure-mode guardrails.",
+  "author": {
+    "name": "zolty",
+    "url": "https://github.com/zolty-mat"
+  },
+  "homepage": "https://github.com/zolty-mat/rocky-prime",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-skill",
+    "plugin",
+    "persona",
+    "rocky",
+    "project-hail-mary",
+    "eridian",
+    "token-compression",
+    "prompt-engineering"
+  ]
+}
